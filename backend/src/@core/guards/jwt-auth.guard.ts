@@ -1,0 +1,7 @@
+// backend/src/@core/guards/jwt-auth.guard.ts
+import { Injectable } from '@nestjs/common';
+import { AuthGuard } from '@nestjs/passport';
+
+@Injectable()
+// 'jwt' is the name we gave to the JwtStrategy class
+export class JwtAuthGuard extends AuthGuard('jwt') { }
